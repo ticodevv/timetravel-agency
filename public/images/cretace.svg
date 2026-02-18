@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="skyCretace" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#134e4a"/>
+      <stop offset="40%" style="stop-color:#166534"/>
+      <stop offset="70%" style="stop-color:#65a30d"/>
+      <stop offset="100%" style="stop-color:#fde047"/>
+    </linearGradient>
+    <linearGradient id="groundGreen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#166534"/>
+      <stop offset="100%" style="stop-color:#14532d"/>
+    </linearGradient>
+    <linearGradient id="dinoGreen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4d7c0f"/>
+      <stop offset="50%" style="stop-color:#365314"/>
+      <stop offset="100%" style="stop-color:#1a2e05"/>
+    </linearGradient>
+    <linearGradient id="volcano" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#7c2d12"/>
+      <stop offset="50%" style="stop-color:#451a03"/>
+      <stop offset="100%" style="stop-color:#1c0a00"/>
+    </linearGradient>
+    <radialGradient id="lava" cx="50%" cy="30%" r="50%">
+      <stop offset="0%" style="stop-color:#fbbf24"/>
+      <stop offset="50%" style="stop-color:#ea580c"/>
+      <stop offset="100%" style="stop-color:#7c2d12"/>
+    </radialGradient>
+    <filter id="mist">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="800" height="600" fill="url(#skyCretace)"/>
+
+  <!-- Distant mountains/volcanoes -->
+  <g fill="url(#volcano)">
+    <polygon points="0,400 100,250 200,400"/>
+    <polygon points="150,400 280,200 410,400"/>
+    <polygon points="600,400 720,220 800,350 800,400"/>
+  </g>
+
+  <!-- Volcano smoke -->
+  <g fill="#94a3b8" opacity="0.3" filter="url(#mist)">
+    <ellipse cx="280" cy="180" rx="50" ry="30"/>
+    <ellipse cx="300" cy="150" rx="40" ry="25"/>
+    <ellipse cx="270" cy="130" rx="35" ry="20"/>
+  </g>
+
+  <!-- Lava glow -->
+  <ellipse cx="280" cy="205" rx="25" ry="10" fill="url(#lava)"/>
+
+  <!-- Pterodactyl in sky -->
+  <g transform="translate(550, 120) scale(0.8)">
+    <path d="M 0 20 Q 30 0 60 15 L 80 10 Q 70 20 60 25 Q 30 35 0 20" fill="#451a03" opacity="0.8"/>
+    <path d="M 60 25 Q 90 40 120 30 L 140 35 Q 110 45 60 35 Z" fill="#451a03" opacity="0.8"/>
+    <circle cx="55" cy="20" r="8" fill="#451a03"/>
+    <polygon points="45,18 30,15 45,22" fill="#7c2d12"/>
+  </g>
+
+  <g transform="translate(150, 80) scale(0.5)">
+    <path d="M 0 20 Q 30 0 60 15 L 80 10 Q 70 20 60 25 Q 30 35 0 20" fill="#451a03" opacity="0.6"/>
+    <path d="M 60 25 Q 90 40 120 30 L 140 35 Q 110 45 60 35 Z" fill="#451a03" opacity="0.6"/>
+  </g>
+
+  <!-- Forest in background -->
+  <g fill="#14532d">
+    <ellipse cx="50" cy="400" rx="60" ry="80"/>
+    <ellipse cx="130" cy="410" rx="50" ry="70"/>
+    <ellipse cx="700" cy="390" rx="70" ry="90"/>
+    <ellipse cx="770" cy="410" rx="50" ry="70"/>
+  </g>
+
+  <!-- Ground -->
+  <rect x="0" y="450" width="800" height="150" fill="url(#groundGreen)"/>
+
+  <!-- Ferns and plants foreground -->
+  <g fill="#15803d">
+    <ellipse cx="50" cy="480" rx="40" ry="50"/>
+    <ellipse cx="750" cy="490" rx="45" ry="55"/>
+    <ellipse cx="200" cy="500" rx="30" ry="40"/>
+    <ellipse cx="600" cy="495" rx="35" ry="45"/>
+  </g>
+
+  <!-- T-Rex -->
+  <g transform="translate(280, 280)">
+    <!-- Body -->
+    <ellipse cx="100" cy="120" rx="80" ry="50" fill="url(#dinoGreen)"/>
+    <!-- Tail -->
+    <path d="M 20 120 Q -40 100 -80 140 Q -60 130 -30 135 Q 0 140 20 130" fill="url(#dinoGreen)"/>
+    <!-- Neck -->
+    <path d="M 150 90 Q 180 50 200 30" stroke="url(#dinoGreen)" stroke-width="35" fill="none" stroke-linecap="round"/>
+    <!-- Head -->
+    <ellipse cx="210" cy="25" rx="40" ry="25" fill="url(#dinoGreen)"/>
+    <!-- Jaw -->
+    <path d="M 230 30 Q 260 35 270 25 Q 260 40 230 40 Z" fill="#365314"/>
+    <!-- Eye -->
+    <circle cx="200" cy="20" r="6" fill="#fde047"/>
+    <circle cx="202" cy="20" r="3" fill="#1a1a1a"/>
+    <!-- Teeth -->
+    <g fill="#f5f5f4">
+      <polygon points="240,32 245,40 250,32"/>
+      <polygon points="250,30 255,38 260,30"/>
+      <polygon points="260,28 264,36 268,28"/>
+    </g>
+    <!-- Arms -->
+    <path d="M 130 100 Q 150 110 145 130" stroke="#365314" stroke-width="8" fill="none"/>
+    <path d="M 140 100 Q 160 105 160 125" stroke="#365314" stroke-width="8" fill="none"/>
+    <!-- Legs -->
+    <path d="M 80 160 Q 70 200 60 230 Q 50 235 55 240 L 80 235 Q 85 225 80 200 Q 90 180 100 165" fill="#365314"/>
+    <path d="M 120 160 Q 130 200 140 230 Q 150 235 145 240 L 120 235 Q 115 225 120 200 Q 110 180 100 165" fill="#365314"/>
+    <!-- Spine details -->
+    <g fill="#4d7c0f">
+      <circle cx="50" cy="115" r="5"/>
+      <circle cx="70" cy="105" r="6"/>
+      <circle cx="95" cy="98" r="7"/>
+      <circle cx="120" cy="95" r="6"/>
+      <circle cx="145" cy="100" r="5"/>
+    </g>
+  </g>
+
+  <!-- Small dinosaur (herbivore) in distance -->
+  <g transform="translate(550, 380) scale(0.6)">
+    <ellipse cx="50" cy="50" rx="40" ry="25" fill="#65a30d"/>
+    <path d="M 80 40 Q 110 30 120 45" stroke="#65a30d" stroke-width="15" fill="none"/>
+    <circle cx="125" cy="42" r="12" fill="#65a30d"/>
+    <circle cx="128" cy="40" r="3" fill="#1a1a1a"/>
+    <path d="M 20 50 Q -10 45 -20 60" stroke="#65a30d" stroke-width="12" fill="none"/>
+    <line x1="35" y1="70" x2="30" y2="100" stroke="#4d7c0f" stroke-width="8"/>
+    <line x1="65" y1="70" x2="70" y2="100" stroke="#4d7c0f" stroke-width="8"/>
+  </g>
+
+  <!-- Foreground plants -->
+  <g fill="#22c55e">
+    <path d="M 0 600 Q 20 550 0 500 Q 30 530 50 490 Q 40 550 60 600 Z"/>
+    <path d="M 780 600 Q 760 540 800 480 Q 770 520 750 470 Q 760 540 740 600 Z"/>
+    <path d="M 100 600 Q 110 570 100 540 Q 120 560 130 530 Q 125 570 140 600 Z"/>
+    <path d="M 680 600 Q 690 560 680 520 Q 700 545 710 510 Q 705 560 720 600 Z"/>
+  </g>
+
+  <!-- Text -->
+  <text x="400" y="570" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#fde047" font-weight="bold">Crétacé -65M</text>
+</svg>
