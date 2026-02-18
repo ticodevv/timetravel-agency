@@ -6,10 +6,9 @@ Webapp pour une agence de voyage temporel fictive, avec destinations interactive
 
 ## Membres du Groupe
 
-- [Nom 1] - [Prenom 1]
-- [Nom 2] - [Prenom 2]
-- [Nom 3] - [Prenom 3]
-- [Nom 4] - [Prenom 4]
+- MAERTEN - Axel
+- CALABUIG - Boris
+- TABOGA - Lukas
 
 ## Stack Technique
 
