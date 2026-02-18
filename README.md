@@ -9,7 +9,7 @@ Webapp pour une agence de voyage temporel fictive, avec destinations interactive
 - MAERTEN - Axel
 - CALABUIG - Boris
 - TABOGA - Lukas
-
+- ABALLAN - Maxime
 ## Stack Technique
 
 - **Framework**: React 18 + Vite
